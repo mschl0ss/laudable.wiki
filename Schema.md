@@ -1,5 +1,5 @@
 [users](https://github.com/mschl0ss/laudable/wiki/Schema#users) |
- [authors](https://github.com/mschl0ss/laudable/wiki/Schema#authors) |
+ [content_creators](https://github.com/mschl0ss/laudable/wiki/Schema#content_creators) |
  [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library) |
  [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) |
  [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) |
@@ -22,8 +22,8 @@ standard users table
 
 #### Possibly other fields like email
 
-## `authors`
-how to do narrators?  separate table or just make this table into `creators`?
+## `content_creator`
+includes both authors and narrators
 
 |column|datatype|details|
 |---|---|---|
@@ -66,6 +66,7 @@ joins table (users, books)
 |release_date|date|make sure this is the best datatype |
 
 * indices on author_id & narrator_id, unique: true
+* both author and narrator are from `content_creators`
 
 ## `genre`
 
