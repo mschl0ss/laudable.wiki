@@ -1,4 +1,5 @@
-
+## Notes
+- should contentCreators have an array that stores authored/narrated books?
 ```javascript
 {
     entities: {
