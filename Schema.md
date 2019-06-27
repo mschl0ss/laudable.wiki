@@ -1,5 +1,6 @@
 ## `users`
 standard users table
+
 |column|datatype|details|
 |---|---|---|
 |Username|string| |
@@ -10,6 +11,7 @@ standard users table
 
 ## `authors`
 how to do narrators?  separate table or just make this table into `creators`
+
 |column|datatype|details|
 |---|---|---|
 |name|string| |
@@ -18,6 +20,7 @@ how to do narrators?  separate table or just make this table into `creators`
 
 ## `books_in_users_library`
 joins table (users, books)
+
 |column|datatype|details|
 |---|---|---|
 |user_id|integer| |
