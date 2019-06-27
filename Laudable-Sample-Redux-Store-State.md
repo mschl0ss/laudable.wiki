@@ -1,15 +1,15 @@
 
 ```javascript
 {
- entities: {
+    entities: {
 
- }
- ui: {
+    }
+    ui: {
 
- }
- errors: {
+    }
+    errors: {
 
- }
+    }
 }
 
 
