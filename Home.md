@@ -2,8 +2,12 @@ Welcome to the laudable wiki!
 
 ## Stuff I dont know (not an exhaustive list)
 
- * tracking stats => frontend or backend?
+ * Implement suggested books?  Best Sellers?
+
+   tracking stats => frontend or backend?
 
    (eg most popular books, users most preferred genre, etc)
 
-   maybe do in a selector?
+   maybe do in a selector?  maybe easier to do in backend because I'll have access to rails methods?
+
+ * shopping cart implementation?
