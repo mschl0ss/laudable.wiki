@@ -1,22 +1,18 @@
-```javascript
 
+```javascript
 {
     entities: {
         users: {
             1: {
                 id: 1,
-                username: 'jsmith',
-                libraryBookIds: [1,3,5],
-                wishListBookIds: [7,9,11]
+                username: 'jsmith'
             },
             2: {
                 id: 2,
-                username: 'jdoe',
-                libraryBookIds: [2,3],
-                wishListBookIds: [15,16,17]
+                username: 'jdoe'
             },
         },
-        content_creators: {
+        contentCreators: {
             1: {
                 id: 1,
                 name: 'Patrick Rothfuss'
@@ -34,7 +30,7 @@
                 name: 'Kim Deal'
             }
         },
-        books_in_users_library: {
+        booksInUsersLibrary: {
             1: {
                 id: 1,
                 user_id: 1,
@@ -46,7 +42,7 @@
                 book_id: 2
             }
         },
-        books_in_users_wishlist: {
+        booksInUsersWishlist: {
             1: {
                 id: 1,
                 user_id: 1,
@@ -85,7 +81,7 @@
                 genre_name: 'Horror'
             }
         },
-        book_genres: {
+        bookGenres: {
             1: {
                 id: 1,
                 book_id: 1,
@@ -95,16 +91,15 @@
                 id: 2,
                 book_id: 2,
                 genre_id: 2
-            }
-        }
-    }
+            },
+        },
+    },
     ui: {
-
-    }
+        loading: true / false
+    },
     errors: {
-
-    }
+        login: ["Incorrect username/password combination"]
+    },
+    session: { currentUserId: 897 }
 }
-
-
 ```
