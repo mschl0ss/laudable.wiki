@@ -1,5 +1,7 @@
 ## Notes
 - should contentCreators have an array that stores authored/narrated books?
+
+## Sample state.store
 ```javascript
 {
     entities: {
