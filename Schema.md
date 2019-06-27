@@ -21,6 +21,7 @@ how to do narrators?  separate table or just make this table into `creators`?
 |---|---|---|
 |id|integer| |
 |name|string| |
+* primary key on name, unique: true
 * Possibly demographic fields
 *** eg on author's bday offer discounts
 
