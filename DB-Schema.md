@@ -43,10 +43,8 @@ includes both authors and narrators
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
+#### Other demographic fields? (bday, etc)
 * index on name, unique: true
-* Possibly demographic fields
-
-   eg on author's bday offer discounts
 
 ## `books`
 
