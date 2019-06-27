@@ -11,3 +11,5 @@ Welcome to the laudable wiki!
    maybe do in a selector?  maybe easier to do in backend because I'll have access to rails methods?
 
  * shopping cart implementation?
+
+ * Audio snippets, how do they work?
