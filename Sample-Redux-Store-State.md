@@ -75,6 +75,28 @@
             },
 
         },
+        genres: {
+            1: {
+                id: 1,
+                genre_name: 'Fantasy'
+            },
+            2: {
+                id: 2,
+                genre_name: 'Horror'
+            }
+        },
+        book_genres: {
+            1: {
+                id: 1,
+                book_id: 1,
+                genre_id: 1
+            },
+            2: {
+                id: 2,
+                book_id: 2,
+                genre_id: 2
+            }
+        }
     }
     ui: {
 
@@ -83,7 +105,6 @@
 
     }
 }
-
 
 
 ```
