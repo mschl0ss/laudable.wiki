@@ -1,4 +1,6 @@
-[users]()
+[users](https://github.com/mschl0ss/laudable/wiki/Schema#users) *
+ [authors](https://github.com/mschl0ss/laudable/wiki/Schema#authors) *
+ [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library)
 
 ## `users`
 standard users table
