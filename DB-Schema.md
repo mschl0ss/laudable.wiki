@@ -13,6 +13,11 @@
  [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) .
  [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre)
 
+#### Shopping Cart:
+ * Should persist
+ * belongs to a user
+ * has many books
+
 
 ## `users`
 standard users table
@@ -76,15 +81,16 @@ joins table (users, books)
 
 ## `books`
 
-|column|datatype|details|
-|---|---|---|
-|id|integer|not null, primary key|
-|Title|string|not null, indexed, unique|
-|author_id|integer|not null, indexed|
-|narrator_id|integer|not null, indexed|
-|release_date|datetime|not null|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|column|datatype|details|notes|
+|---|---|---|---|
+|id|integer|not null, primary key| |
+|Title|string|not null, indexed, unique| |
+|author_id|integer|not null, indexed| |
+|narrator_id|integer|not null, indexed| |
+|release_date|datetime|not null| |
+|price_in_cents|integer|not null|will need to convert to $0.00 format|
+|created_at|datetime|not null| |
+|updated_at|datetime|not null| |
 
 * indices on title, author_id & narrator_id, unique: true
 * both author and narrator are from `content_creators`
