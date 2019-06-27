@@ -1,19 +1,19 @@
 ##### Users: 
- [users](https://github.com/mschl0ss/laudable/wiki/Schema#users) .
- [content_creators](https://github.com/mschl0ss/laudable/wiki/Schema#content_creators)
+ [users](https://github.com/mschl0ss/laudable/wiki/DB-Schema#users) .
+ [content_creators](https://github.com/mschl0ss/laudable/wiki/DB-Schema#content_creators)
 
 ##### Books:
- [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) . 
- [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre)
+ [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) . 
+ [genre](https://github.com/mschl0ss/laudable/wiki/DB-Schema#genre)
 
 #### Shopping Cart:
-[shopping_cart](https://github.com/mschl0ss/laudable/wiki/Schema#books)
+[shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books)
 
 ##### Joins Tables:
- [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library) .
- [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) . 
- [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres) .
- [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/Schema#shopping_cart_books)
+ [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_users_library) .
+ [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_users_wishlist) . 
+ [book_genres](https://github.com/mschl0ss/laudable/wiki/DB-Schema#book_genres) .
+ [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart_books)
 
 
 ## `users`
