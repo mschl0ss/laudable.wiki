@@ -3,6 +3,7 @@ standard users table
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |Username|string| |
 |password_digest|string| |
 |session_token|string| |
@@ -18,6 +19,7 @@ how to do narrators?  separate table or just make this table into `creators`?
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |name|string| |
 * Possibly demographic fields
 *** eg on author's bday offer discounts
@@ -27,6 +29,7 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |user_id|integer| |
 |book_id|integer| |
 
@@ -43,6 +46,7 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |Title|string| |
 |author_id|integer| |
 |release_date|date|make sure this is the best datatype |
@@ -51,12 +55,15 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |genre_name|string| |
 
 ## `book_genres`
+joins table (books, genres)
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |book_id|integer| |
 |genre_id|integer| |
 
