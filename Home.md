@@ -8,6 +8,8 @@ Laudable is an Audible clone created by Marc Schlossberg.  It replicates the cor
 
 ## Stuff I dont know (not an exhaustive list)
 
+ * Do CSS as I go or at the end?
+
  * Implement suggested books?  Best Sellers?
 
    tracking stats => frontend or backend?
