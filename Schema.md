@@ -1,9 +1,10 @@
 ## `users`
 |column|datatype|details|
-|-|-|
+|---|---|---|
 |Username|string| |
 |password_digest|string| |
 |session_token|string| |
+
 *(Possibly other fields like email)
 
 authors
