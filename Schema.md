@@ -5,22 +5,27 @@
 |password_digest|string| |
 |session_token|string| |
 
-*(Possibly other fields like email)
+* Possibly other fields like email
 
-authors
-————
-name
-(Possibly demographic fields)
+# `authors`
+|column|datatype|details|
+|---|---|---|
+|name|string| |
+* Possibly demographic fields
+*** eg on author's bday offer discounts
+* how to do narrators?  separate table or just make this table into `creators`
 
 books_in_users_library
-————
-user_id
-book_id
+|column|datatype|details|
+|---|---|---|
+|user_id|integer|
+|book_id|integer|
 
 books_in_users_wishlist
-————
-user_id
-book_id
+|column|datatype|details|
+|---|---|---|
+|user_id|integer|
+|book_id|integer|
 
 
 books
