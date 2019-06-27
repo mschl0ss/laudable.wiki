@@ -1,5 +1,8 @@
 Welcome to the laudable wiki!
 
+
+[Sample Store](https://github.com/mschl0ss/laudable/wiki/Sample-Redux-Store)
+
 ## Stuff I dont know (not an exhaustive list)
 
  * Implement suggested books?  Best Sellers?
