@@ -1,7 +1,9 @@
 [users](https://github.com/mschl0ss/laudable/wiki/Schema#users) |
  [content_creators](https://github.com/mschl0ss/laudable/wiki/Schema#content_creators) |
  [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library) |
- [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) |
+ [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist)
+
+
  [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) |
  [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre) |
  [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres)
