@@ -1,8 +1,6 @@
 ## Notes
-- should contentCreators have an array that stores authored/narrated books?
-
-## Sample state.store
-```javascript
+    - should contentCreators have an array that stores authored / narrated books ?
+ ```javascript
 {
     entities: {
         users: {
@@ -33,69 +31,91 @@
                 name: 'Kim Deal'
             }
         },
-        booksInUsersLibrary: {
-            1: {
-                id: 1,
-                user_id: 1,
-                book_id: 1
-            }
-            2: {
-                id: 2,
-                user_id: 3,
-                book_id: 2
-            }
-        },
-        booksInUsersWishlist: {
-            1: {
-                id: 1,
-                user_id: 1,
-                book_id: 3
-            }
-            2: {
-                id: 2,
-                user_id: 2,
-                book_id: 5
-            }
-        },
         books: {
             1: {
                 id: 1,
                 title: 'Name of the Wind',
-                author_id: 1,
-                narrator_id: 2,
-                release_date: '1/1/2000'
+                authorId: 1,
+                narratorId: 2,
+                releaseDate: '1/1/2000'
             },
             2: {
                 id: 2,
                 title: 'Swamp Thing',
-                author_id: 3,
-                narrator_id: 4,
-                release_date: '1/1/1980'
+                authorId: 3,
+                narratorId: 4,
+                releaseDate: '1/1/1980'
             },
 
         },
         genres: {
             1: {
                 id: 1,
-                genre_name: 'Fantasy'
+                genreName: 'Fantasy'
             },
             2: {
                 id: 2,
-                genre_name: 'Horror'
+                genreName: 'Horror'
+            }
+        },
+        shoppingCart: {
+            1: {
+                id: 1,
+                userId: 1
+            },
+            1: {
+                id: 2,
+                userId: 5
+            },
+        },
+        booksInUsersLibrary: {
+            1: {
+                id: 1,
+                userId: 1,
+                bookId: 1
+            }
+            2: {
+                id: 2,
+                userId: 3,
+                bookId: 2
+            }
+        },
+        booksInUsersWishlist: {
+            1: {
+                id: 1,
+                userId: 1,
+                bookId: 3
+            }
+            2: {
+                id: 2,
+                userId: 2,
+                bookId: 5
             }
         },
         bookGenres: {
             1: {
                 id: 1,
-                book_id: 1,
-                genre_id: 1
+                bookId: 1,
+                genreId: 1
             },
             2: {
                 id: 2,
-                book_id: 2,
-                genre_id: 2
+                bookOd: 2,
+                genreId: 2
             },
         },
+        shoppingCartBooks: {
+            1: {
+                id: 1,
+                shoppingCartId: 1,
+                bookId: 2,
+            },
+            2: {
+                id: 2,
+                shoppingCartId: 1,
+                bookId: 1
+            },
+        }
     },
     ui: {
         loading: true / false
