@@ -7,7 +7,10 @@ standard users table
 |password_digest|string| |
 |session_token|string| |
 
-* Possibly other fields like email
+ * index on username, unique: true
+ * index on email, unique: true
+ * index on session_token, unique: true
+####Possibly other fields like email
 
 ## `authors`
 how to do narrators?  separate table or just make this table into `creators`?
