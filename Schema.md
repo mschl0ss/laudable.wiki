@@ -4,8 +4,7 @@
  [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) |
  [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) |
  [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre) |
- [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres) |
- [shopping_cart](https://github.com/mschl0ss/laudable/wiki/Schema#shopping_cart)
+ [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres)
 
 ## `users`
 standard users table
@@ -30,7 +29,7 @@ how to do narrators?  separate table or just make this table into `creators`?
 |---|---|---|
 |id|integer| |
 |name|string| |
-* primary key on name, unique: true
+* index on name, unique: true
 * Possibly demographic fields
 *** eg on author's bday offer discounts
 
@@ -43,6 +42,8 @@ joins table (users, books)
 |user_id|integer| |
 |book_id|integer| |
 
+* indices on user_id & book_id
+
 ## `books_in_users_wishlist`
 joins table (users, books)
 
@@ -52,6 +53,7 @@ joins table (users, books)
 |user_id|integer| |
 |book_id|integer| |
 
+* indices on user_id & book_id
 
 ## `books`
 
@@ -60,7 +62,10 @@ joins table (users, books)
 |id|integer| |
 |Title|string| |
 |author_id|integer| |
+|narrator_id|integer| |
 |release_date|date|make sure this is the best datatype |
+
+* indices on author_id & narrator_id, unique: true
 
 ## `genre`
 
@@ -78,5 +83,4 @@ joins table (books, genres)
 |book_id|integer| |
 |genre_id|integer| |
 
-## `shopping_cart`
-(Not really sure how to do this part)
+* indices on genre_id & book_id
