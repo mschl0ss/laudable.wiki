@@ -1,0 +1,16 @@
+
+```javascript
+{
+ entities: {
+
+ }
+ ui: {
+
+ }
+ errors: {
+
+ }
+}
+
+
+```
