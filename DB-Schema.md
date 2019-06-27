@@ -11,7 +11,7 @@
 
 ##### Books:
  [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) |
- [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre) |
+ [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre)
 
 
 ## `users`
