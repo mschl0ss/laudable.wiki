@@ -1,22 +1,19 @@
 ##### Users: 
-
  [users](https://github.com/mschl0ss/laudable/wiki/Schema#users) .
  [content_creators](https://github.com/mschl0ss/laudable/wiki/Schema#content_creators)
 
-##### Joins Tables:
-
- [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library) .
- [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) . 
- [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres)
-
 ##### Books:
- [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) .
+ [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) . 
  [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre)
 
 #### Shopping Cart:
- * Should persist
- * belongs to a user
- * has many books
+[shopping_cart](https://github.com/mschl0ss/laudable/wiki/Schema#books)
+
+##### Joins Tables:
+ [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library) .
+ [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) . 
+ [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres) .
+ [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/Schema#shopping_cart_books)
 
 
 ## `users`
@@ -25,7 +22,7 @@ standard users table
 |column|datatype|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|Username|string|not null, indexed, unique|
+|username|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 |created_at|datetime|not null|
@@ -35,8 +32,6 @@ standard users table
  * index on username, unique: true
  * index on email, unique: true
  * index on session_token, unique: true
-
-
 
 ## `content_creator`
 includes both authors and narrators
@@ -52,32 +47,6 @@ includes both authors and narrators
 * Possibly demographic fields
 
    eg on author's bday offer discounts
-
-## `books_in_users_library`
-joins table (users, books)
-
-|column|datatype|details|
-|---|---|---|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|book_id|integer|not null, indexed|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-* indices on user_id & book_id
-
-## `books_in_users_wishlist`
-joins table (users, books)
-
-|column|datatype|details|
-|---|---|---|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|book_id|integer|not null, indexed|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
-
-* indices on user_id & book_id
 
 ## `books`
 
@@ -106,6 +75,42 @@ joins table (users, books)
 
 * index on genre_name, unique: true
 
+## `shopping_cart`
+|column|datatype|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* index on user_id
+
+## `books_in_users_library`
+joins table (users, books)
+
+|column|datatype|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|book_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* indices on user_id & book_id
+
+## `books_in_users_wishlist`
+joins table (users, books)
+
+|column|datatype|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|book_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* indices on user_id & book_id
+
 ## `book_genres`
 joins table (books, genres)
 
@@ -118,3 +123,16 @@ joins table (books, genres)
 |updated_at|datetime|not null|
 
 * indices on genre_id & book_id
+
+## `shopping_cart_books`
+joins tables (shopping_cart, books)
+
+|column|datatype|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|shopping_cart_id|integer|not null, indexed|
+|book_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* index on shopping_cart_id, book_id
