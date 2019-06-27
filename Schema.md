@@ -58,11 +58,3 @@ joins table (users, books)
 
 ## `shopping_cart`
 (Not really sure how to do this part)
-|column|datatype|details|
-|---|---|---|
-| | |
-
-
-—tracking stats => frontend or backend?
-	(eg most popular books, users most preferred genre, etc)
-	-maybe do in a selector?
