@@ -1,6 +1,11 @@
-[users](https://github.com/mschl0ss/laudable/wiki/Schema#users) *
- [authors](https://github.com/mschl0ss/laudable/wiki/Schema#authors) *
- [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library)
+[users](https://github.com/mschl0ss/laudable/wiki/Schema#users) |
+ [authors](https://github.com/mschl0ss/laudable/wiki/Schema#authors) |
+ [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_library) |
+ [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/Schema#books_in_users_wishlist) |
+ [books](https://github.com/mschl0ss/laudable/wiki/Schema#books) |
+ [genre](https://github.com/mschl0ss/laudable/wiki/Schema#genre) |
+ [book_genres](https://github.com/mschl0ss/laudable/wiki/Schema#book_genres) |
+ [shopping_cart](https://github.com/mschl0ss/laudable/wiki/Schema#shopping_cart)
 
 ## `users`
 standard users table
