@@ -38,6 +38,7 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
+|id|integer| |
 |user_id|integer| |
 |book_id|integer| |
 
