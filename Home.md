@@ -4,6 +4,6 @@ Welcome to the laudable wiki!
 
  * tracking stats => frontend or backend?
 
-(eg most popular books, users most preferred genre, etc)
+   (eg most popular books, users most preferred genre, etc)
 
-maybe do in a selector?
+   maybe do in a selector?
