@@ -7,7 +7,7 @@
 
 * Possibly other fields like email
 
-# `authors`
+## `authors`
 |column|datatype|details|
 |---|---|---|
 |name|string| |
@@ -15,14 +15,14 @@
 *** eg on author's bday offer discounts
 * how to do narrators?  separate table or just make this table into `creators`
 
-#`books_in_users_library`
+## `books_in_users_library`
 
 |column|datatype|details|
 |---|---|---|
 |user_id|integer| |
 |book_id|integer| |
 
-# `books_in_users_wishlist`
+## `books_in_users_wishlist`
 
 |column|datatype|details|
 |---|---|---|
