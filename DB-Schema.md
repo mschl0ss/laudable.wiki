@@ -19,10 +19,12 @@ standard users table
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|Username|string| |
-|password_digest|string| |
-|session_token|string| |
+|id|integer|not null, primary key|
+|Username|string|not null, indexed, unique|
+|password_digest|string|not null|
+|session_token|string|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 #### Possibly other fields like email
  * index on username, unique: true
@@ -36,8 +38,11 @@ includes both authors and narrators
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|name|string| |
+|id|integer|not null, primary key|
+|name|string|not null, indexed, unique|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
 * index on name, unique: true
 * Possibly demographic fields
 *** eg on author's bday offer discounts
@@ -47,9 +52,11 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|user_id|integer| |
-|book_id|integer| |
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|book_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * indices on user_id & book_id
 
@@ -58,9 +65,11 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|user_id|integer| |
-|book_id|integer| |
+|id|integer|not null, primary key|
+|user_id|integer|not null, indexed|
+|book_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * indices on user_id & book_id
 
@@ -68,29 +77,37 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|Title|string| |
-|author_id|integer| |
-|narrator_id|integer| |
-|release_date|date|make sure this is the best datatype |
+|id|integer|not null, primary key|
+|Title|string|not null, indexed, unique|
+|author_id|integer|not null, indexed|
+|narrator_id|integer|not null, indexed|
+|release_date|datetime|not null|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
-* indices on author_id & narrator_id, unique: true
+* indices on title, author_id & narrator_id, unique: true
 * both author and narrator are from `content_creators`
 
 ## `genre`
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|genre_name|string| |
+|id|integer|not null, primary key|
+|genre_name|string|not null, unique, indexed |
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
+
+* index on genre_name, unique: true
 
 ## `book_genres`
 joins table (books, genres)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer| |
-|book_id|integer| |
-|genre_id|integer| |
+|id|integer|not null, primary key|
+|book_id|integer|not null, indexed|
+|genre_id|integer|not null, indexed|
+|created_at|datetime|not null|
+|updated_at|datetime|not null|
 
 * indices on genre_id & book_id
