@@ -1,6 +1,6 @@
 Welcome to the laudable wiki!
 
-[DB Schema](https://github.com/mschl0ss/laudable/wiki/DB-Schema)
+[DB Schema](https://github.com/mschl0ss/laudable/wiki/DB-Schema) . 
 [Sample Store](https://github.com/mschl0ss/laudable/wiki/Sample-Redux-Store)
 
 ## Stuff I dont know (not an exhaustive list)
