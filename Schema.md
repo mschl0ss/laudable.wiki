@@ -1,4 +1,5 @@
 ## `users`
+standard users table
 |column|datatype|details|
 |---|---|---|
 |Username|string| |
@@ -8,22 +9,22 @@
 * Possibly other fields like email
 
 ## `authors`
+how to do narrators?  separate table or just make this table into `creators`
 |column|datatype|details|
 |---|---|---|
 |name|string| |
 * Possibly demographic fields
 *** eg on author's bday offer discounts
-* how to do narrators?  separate table or just make this table into `creators`
 
 ## `books_in_users_library`
-
+joins table (users, books)
 |column|datatype|details|
 |---|---|---|
 |user_id|integer| |
 |book_id|integer| |
 
 ## `books_in_users_wishlist`
-
+joins table (users, books)
 |column|datatype|details|
 |---|---|---|
 |user_id|integer| |
