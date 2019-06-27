@@ -45,7 +45,8 @@ includes both authors and narrators
 
 * index on name, unique: true
 * Possibly demographic fields
-*** eg on author's bday offer discounts
+
+   eg on author's bday offer discounts
 
 ## `books_in_users_library`
 joins table (users, books)
