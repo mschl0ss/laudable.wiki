@@ -18,11 +18,12 @@ standard users table
 |password_digest|string| |
 |session_token|string| |
 
+#### Possibly other fields like email
  * index on username, unique: true
  * index on email, unique: true
  * index on session_token, unique: true
 
-#### Possibly other fields like email
+
 
 ## `content_creator`
 includes both authors and narrators
