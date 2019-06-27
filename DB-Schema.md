@@ -7,7 +7,7 @@
  [genre](https://github.com/mschl0ss/laudable/wiki/DB-Schema#genre)
 
 #### Shopping Cart:
-[shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books)
+[shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart)
 
 ##### Joins Tables:
  [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_users_library) .
