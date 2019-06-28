@@ -25,13 +25,11 @@ standard users table
 |username|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
+|email|string|not null, indexed, unique|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|
 
-#### Possibly other fields like email
- * index on username, unique: true
- * index on email, unique: true
- * index on session_token, unique: true
+ * indices on username, email, session_token unique: true
 
 ## `content_creator`
 includes both authors and narrators
