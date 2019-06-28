@@ -1,16 +1,21 @@
 ## Notes
+
     - should contentCreators have an array that stores authored / narrated books ?
- ```javascript
+
+
+```javascript
 {
     entities: {
         users: {
             1: {
                 id: 1,
-                username: 'jsmith'
+                username: 'jsmith',
+                email: 'j@smith.com'
             },
             2: {
                 id: 2,
-                username: 'jdoe'
+                username: 'jdoe',
+                email: 'j@doe.com'
             },
         },
         contentCreators: {
