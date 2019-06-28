@@ -10,8 +10,8 @@
 [shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart)
 
 ##### Joins Tables:
- [books_in_users_library](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_users_library) .
- [books_in_users_wishlist](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_users_wishlist) . 
+ [books_in_user_library](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_user_library) .
+ [books_in_user_wishlist](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_user_wishlist) . 
  [book_genres](https://github.com/mschl0ss/laudable/wiki/DB-Schema#book_genres) .
  [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart_books)
 
@@ -81,7 +81,7 @@ includes both authors and narrators
 
 * index on user_id
 
-## `books_in_users_library`
+## `books_in_user_library`
 joins table (users, books)
 
 |column|datatype|details|
@@ -94,7 +94,7 @@ joins table (users, books)
 
 * indices on user_id & book_id
 
-## `books_in_users_wishlist`
+## `books_in_user_wishlist`
 joins table (users, books)
 
 |column|datatype|details|
