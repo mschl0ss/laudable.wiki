@@ -1,5 +1,5 @@
 ## Notes
-   * should contentCreators have an array that stores authored / narrated books ?
+
 ```javascript
 {
     entities: {
@@ -18,19 +18,23 @@
         contentCreators: {
             1: {
                 id: 1,
-                name: 'Patrick Rothfuss'
+                name: 'Patrick Rothfuss',
+                createdBooks: [1]
             },
             2: {
                 id: 2,
-                name: 'Frank Black'
+                name: 'Frank Black',
+                createdBooks: [1]
             },
             3: {
                 id: 3,
-                name: 'Alan Moore'
+                name: 'Alan Moore',
+                createdBooks: [2]
             },
             4: {
                 id: 4
-                name: 'Kim Deal'
+                name: 'Kim Deal',
+                createdBooks: [2]
             }
         },
         books: {
