@@ -1,7 +1,5 @@
 ## Notes
-  * should contentCreators have an array that stores authored / narrated books ?
-
-
+   * should contentCreators have an array that stores authored / narrated books ?
 ```javascript
 {
     entities: {
@@ -72,7 +70,7 @@
                 userId: 5
             },
         },
-        booksInUsersLibrary: {
+        booksInUserLibrary: {
             1: {
                 id: 1,
                 userId: 1,
@@ -84,7 +82,7 @@
                 bookId: 2
             }
         },
-        booksInUsersWishlist: {
+        booksInUserWishlist: {
             1: {
                 id: 1,
                 userId: 1,
