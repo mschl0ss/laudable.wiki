@@ -8,6 +8,8 @@ Laudable is an Audible clone created by Marc Schlossberg.  It replicates the cor
 
 ## Stuff I dont know (not an exhaustive list)
 
+ * ActiveStorage, how does it work?
+
  * Do CSS as I go or at the end?
 
  * Implement suggested books?  Best Sellers?
@@ -19,8 +21,6 @@ Laudable is an Audible clone created by Marc Schlossberg.  It replicates the cor
    maybe do in a selector?  maybe easier to do in backend because I'll have access to rails methods?
 
  * shopping cart implementation?
-
- * Audio snippets, how do they work?
 
  * Alternate name ideas: 
 
