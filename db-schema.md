@@ -1,8 +1,8 @@
-##### Users: 
+#### Users: 
  [users](https://github.com/mschl0ss/laudable/wiki/DB-Schema#users) .
  [content_creators](https://github.com/mschl0ss/laudable/wiki/DB-Schema#content_creators)
 
-##### Books:
+#### Books:
  [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) . 
  [languages](https://github.com/mschl0ss/laudable/wiki/DB-Schema#languages) . 
  [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories) .
@@ -12,7 +12,7 @@
 #### Shopping Cart:
 [shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart)
 
-##### Joins Tables:
+#### Joins Tables:
  [books_in_user_library](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_user_library) .
  [books_in_user_wishlist](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_user_wishlist) . 
  [book_categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#book_categories) .
