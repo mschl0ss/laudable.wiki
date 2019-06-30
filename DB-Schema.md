@@ -85,6 +85,8 @@ includes both authors and narrators
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
+ * indices on `book_id`, `user_id`, `rating_overall`, unique: true
+
 ## shopping_cart
 |column|datatype|details|
 |---|---|---|
