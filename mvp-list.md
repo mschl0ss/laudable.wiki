@@ -16,6 +16,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 ## 1. Hosting on Heroku
 ### 7 / 03 / 2019 :: Wednesday :: 1 day
 
+.
+
 ## 2. User sign up and sign in.  Demo user sign in.
 ### 7 / 03 / 2019 :: Wednesday :: 2 days
 * User is greeted by not logged in splash page
@@ -31,9 +33,9 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 * On login, user is greeted by logged in splash page **(NEED TO REVIEW)**
 * User engages with the catalog by using the 'Browse' drop down on the Nav Bar
 * When a top level category is chosen in the navbar, several sections render
-    1. Subcategories component - lists all direct subcategories of given category
-    2. BooksSlideShow component - Best Sellers - Display those books in the given category that whose Ids occur most frequently in `books_in_user_library`
-    3. BooksSlideShow component - New Releases -Display those books in the given category that were relased most recently
+    * Subcategories component - lists all direct subcategories of given category
+    * BooksSlideShow component - Best Sellers - Display those books in the given category that whose Ids occur most frequently in `books_in_user_library`
+    * BooksSlideShow component - New Releases -Display those books in the given category that were relased most recently
 
 #### BONUS
 * On mouse over of an individual book, a pop up shows book info, overall review score, and the most helpful review
@@ -70,8 +72,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
 .
      
-## 6 Library / Shopping Cart :: 7 / 10 / 2019 :: Wednesday :: 2 days
-### 
+## 6 Library / Shopping Cart
+### 7 / 10 / 2019 :: Wednesday :: 2 days
 * User can add books to the shopping cart from the book show page or search results
 * User accesses cart from UserNav bar
 * Cart has three sections
