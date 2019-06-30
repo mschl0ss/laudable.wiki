@@ -1,3 +1,4 @@
+
 ```javascript
 {
     entities: {
@@ -92,6 +93,7 @@
                 id: 1,
                 bookId: 1,
                 userId: 2,
+                reviewTypeId: 1,
                 ratingOverall: 5,
                 ratingPerformance: 3,
                 ratingStory: 5,
@@ -100,11 +102,26 @@
                 id: 2,
                 bookId: 2,
                 userId: 5,
+                reviewTypeId: 3,
                 ratingOverall: 5
                 ratingPerformance: 5,
                 ratingStory: 5
             },
-        }
+        },
+        reviewTypes: {
+            1: {
+                id: 1,
+                type: 'user',
+            },
+            2: {
+                id: 2,
+                type: 'critic',
+            },
+            3: {
+                id: 3,
+                type: 'editor',
+            },
+        },
         shoppingCart: {
             1: {
                 id: 1,
