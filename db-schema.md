@@ -91,7 +91,7 @@ includes both authors and narrators
 
 ## `reviews`
 review types are limited to 3 types by model validation
-* ['editor', 'critic', 'user']
+* 'editor', 'critic', 'user'
 
 |column|datatype|details|
 |---|---|---|
@@ -128,6 +128,7 @@ review types are limited to 3 types by model validation
 
 ## `books_in_user_collection`
 joins table (users, books)
+
 `collection_type` is either **'library'** or **'wishlist'**
 
 |column|datatype|details|
