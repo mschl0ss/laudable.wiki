@@ -3,12 +3,17 @@
 
 ### Can i have multiple routes going to the same place
 Given these two routes:
-1 `GET /api/books/:categoryId/books` - returns all books of a given category
+
+1 `GET /api/books/:categoryId` - returns all books of a given category
+
 2 `GET /api/books/:bookId` - returns a given book
 
-could 1 just be `/books/:categoryId` ?  How would I diferentiate between the two
+Does this work?  How would I differentiate between the two
  requests? Since they'd be coming in along the same route with a wildcard, they'd
- look identical.  
+ look identical.
+
+*current design in backend_routes*
+:`/books/:categoryId/books`
 
 ### How do I implement search?
 Frontend routes?
