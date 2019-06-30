@@ -7,11 +7,6 @@
 
 .
 
-### Probably don't need a joings table for books/categories
-Each book only has one category
-
-.
-
 ### Composite keys
 Eg in `books_in_user_library` the combination of book and user should be unique.
 Should I enforce at db level, model level, or later?
