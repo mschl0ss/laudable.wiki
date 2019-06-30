@@ -72,20 +72,24 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
 .
      
-## 6 Library / Shopping Cart
-### 7 / 10 / 2019 :: Wednesday :: 2 days
+## 6 Library / Shopping Cart :: 7 / 10 / 2019 :: Wednesday :: 2 days
+### 
 * User can add books to the shopping cart from the book show page or search results
 * User accesses cart from UserNav bar
 * Cart has three sections
   1. Cart - shows books in cart
   2. Checkout - user can submit purchase (include and 'add money to account' button)
-  3. Confirmation - Cost is deducted from user's wallet and books are added to the library.
+  3. Confirmation - 
+    1. Cost is deducted from user's wallet
+    2. books are added to the library.
+    3. shopping cart is deleted and a new one is made
 * Library page shows a list with details of all owned books
 
 #### BONUS
 * Cart page shows the subtotal on the right 
 * SEARCH: results include either two buttons for adding to library/wishlist or a button 'In your library' that redirects to library
 * SHOW: If a book is in a user's library, they can leave a review on the show page
+* order history
 
 .
      
