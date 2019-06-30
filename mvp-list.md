@@ -38,6 +38,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
   * Search results display in drop down that appears below text input
   * Search results update roughly 1 second after last keypress
   * Search returns a list of books, prioritizing title match then author match (based on top result)
+
+#### BONUS
   * Search results page has the following features:
     1. List of categories with count.  Each category is a clickable link to further narrow search results
     2. 'Filter by' section allows filtering by length & language
