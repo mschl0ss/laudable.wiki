@@ -90,7 +90,7 @@ includes both authors and narrators
 .
 
 ## `reviews`
-review types are limited to **'editor'**, **'critic'?**, or **'user'**
+review types are limited to **'editor'**, **'critic'**, or **'user'**
 
 |column|datatype|details|
 |---|---|---|
