@@ -15,7 +15,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
  ## 2. User sign up and sign in.  Demo user sign in.
  ### 7 / 03 / 2019 :: Wednesday :: 2 days
-  * User is greeted by splash page
+  * User is greeted by not logged in splash page
   * Users can sign up, sign in, and log out
   * Users can use a demo login to try out the site
   * Users can't use certain features without logging in
@@ -23,13 +23,13 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
 
 
-
 ## 3. Audio Books / Categories
 ### 7 / 05 / 2019 :: Friday :: 1 day
+  * On login, user is greeted by logged in splash page (NEED TO REVIEW)
   * User engages with the catalog by using the 'Browse' drop down on the Nav Bar
   * When a top level category is chosen in the navbar, several sections render
      1. Subcategories component - lists all direct subcategories of given category
-     2. Best Sellers component - Display those books in the given category that appear most frequently in users' libraries
+     2. Best Sellers component - Display those books in the given category that whose Ids occur most frequently in `books_in_user_library`
      3. New Release component - Display those books in the given category that were relased most recently
 
 
@@ -50,7 +50,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 ### 7 / 08 / 2019 :: Monday :: 2 days
   * Book show page should display when it is clicked on in either search results or book/categories indexes
   * Should display book info, including category tree.
-  * If the book is in the user's library, they can leave reviews and ratings
+  * Display a 'People who bought this also bought' section
   * Displays an editorial review
   * Display publisher summary
   * Displays critic reviews
