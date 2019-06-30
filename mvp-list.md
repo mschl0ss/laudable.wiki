@@ -6,19 +6,22 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
  Due date is 7/12
 
- #### Prework
+ ## Prework
  ### 6 / 30 / 2019 :: Sunday :: 1 day
   * Prepare seed data
 
- ### 1. Hosting on Heroku
- #### 7 / 03 / 2019 :: Wednesday :: 1 day
+ ## 1. Hosting on Heroku
+ ### 7 / 03 / 2019 :: Wednesday :: 1 day
 
- ### 2. User sign up and sign in.  Demo user sign in.
- #### 7 / 03 / 2019 :: Wednesday :: 2 days
+ ## 2. User sign up and sign in.  Demo user sign in.
+ ### 7 / 03 / 2019 :: Wednesday :: 2 days
   * Users can sign up, sign in, and log out
   * Users can use a demo login to try out the site
   * Users can't use certain features without logging in
      Adding reviews, personal library, shopping cart all require log in
+
+
+
 
 ## 3. Audio Books / Categories
 ### 7 / 05 / 2019 :: Friday :: 1 day
@@ -28,6 +31,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
      2. Best Sellers component - Display those books in the given category that appear most frequently in users' libraries
      3. New Release component - Display those books in the given category that were relased most recently
 
+
+     
 ## 4. Search
 ### 7 / 06 / 2019 :: Saturday :: 2 days
   * User can use search field in nav bar
@@ -38,6 +43,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
     1. List of categories with count.  Each category is a clickable link to further narrow search results
     2. 'Filter by' section allows filtering by length & language
 
+
+     
 ## 5. Book Show Page with Comments
 ### 7 / 08 / 2019 :: Monday :: 2 days
   * Book show page should display when it is clicked on in either search results or book/categories indexes
@@ -50,6 +57,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
   * Display a comments section
   * Comments section is sortable by most recent or most helpful
 
+
+     
 ## 6. Library / Shopping Cart
 ### 7 / 10 / 2019 :: Wednesday :: 2 days
   * User can add books to the shopping cart from the book show page or search results
@@ -64,6 +73,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
   * SHOW: If a book is in a user's library, they can leave a review on the show page
 
 
+
+     
 ## 7. Production README
 ### 7 / 12 / 2019 :: Friday :: 1/2 day
 
