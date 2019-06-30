@@ -13,6 +13,7 @@
 
 * `/`
     * `NoSessionSplash`
+
     OR
     * `SessionSplash`
 * `/login`
