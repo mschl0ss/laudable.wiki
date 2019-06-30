@@ -43,27 +43,51 @@
                 title: 'Name of the Wind',
                 authorId: 1,
                 narratorId: 2,
-                releaseDate: '1/1/2000'
+                releaseDate: '1/1/2000',
+                lengthInMinutes: 500,
+                priceInCents: 2000,
+                reviews: [3, 5, 7]
             },
             2: {
                 id: 2,
                 title: 'Swamp Thing',
                 authorId: 3,
                 narratorId: 4,
-                releaseDate: '1/1/1980'
+                releaseDate: '1/1/1980',
+                lengthInMinutes: 300,
+                priceInCents: 1500,
+                reviews: [2, 4, 6]
             },
 
         },
-        genres: {
+        categories: {
             1: {
                 id: 1,
-                genreName: 'Fantasy'
+                categoryName: 'Fantasy'
             },
             2: {
                 id: 2,
-                genreName: 'Horror'
+                categoryName: 'Horror'
             }
         },
+        reviews: {
+            1: {
+                id: 1,
+                bookId: 1,
+                userId: 2,
+                ratingOverall: 5,
+                ratingPerformance: 3,
+                ratingStory: 5,
+            },
+            2: {
+                id: 2,
+                bookId: 2,
+                userId: 5,
+                ratingOverall: 5
+                ratingPerformance: 5,
+                ratingStory: 5
+            },
+        }
         shoppingCart: {
             1: {
                 id: 1,
@@ -98,16 +122,16 @@
                 bookId: 5
             }
         },
-        bookGenres: {
+        bookCategories: {
             1: {
                 id: 1,
                 bookId: 1,
-                genreId: 1
+                categoryId: 1
             },
             2: {
                 id: 2,
                 bookOd: 2,
-                genreId: 2
+                categoryId: 2
             },
         },
         shoppingCartBooks: {
