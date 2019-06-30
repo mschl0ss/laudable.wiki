@@ -32,6 +32,6 @@
 * `/users/:userId/books`
     * `UserLibraryIndex`
         * `UserLibraryIndexItem`
-* `/shoppingCart/:userId`
+* `/users/:userId/shoppingCart`
     * `ShoppingCart`
 
