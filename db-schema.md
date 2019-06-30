@@ -3,7 +3,7 @@
  [content_creators](https://github.com/mschl0ss/laudable/wiki/DB-Schema#content_creators)
 
 #### Books:
- [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) . 
+ [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) .
  [languages](https://github.com/mschl0ss/laudable/wiki/DB-Schema#languages) . 
  [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories) .
  [reviews](https://github.com/mschl0ss/laudable/wiki/DB-Schema#reviews) .
@@ -50,19 +50,20 @@ includes both authors and narrators
 * index on `name`, unique: true
 
 ## `books`
-
-|column|datatype|details|notes|
-|---|---|---|---|
-|`id`|integer|not null, primary key| |
-|`Title`|string|not null, indexed, unique| |
-|`author_id`|integer|not null, indexed| |
-|`narrator_id`|integer|not null, indexed| |
-|`release_date`|datetime|not null| |
-|`length_in_minutes`|integer|not null| |
-|`price_in_cents`|integer|not null|will need to convert to $0.00 format|
-|`language_id`|integer|not null| |
-|`created_at`|datetime|not null| |
-|`updated_at`|datetime|not null| |
+* will need to convert price_in_cents to $0.00 format
+|column|datatype|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`Title`|string|not null, indexed, unique|
+|`author_id`|integer|not null, indexed|
+|`narrator_id`|integer|not null, indexed|
+|`publisher_summary`|text|not null
+|`release_date`|datetime|not null|
+|`length_in_minutes`|integer|not null|
+|`price_in_cents`|integer|not null|
+|`language_id`|integer|not null|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * indices on `title`, `author_id` & `narrator_id`, unique: true
 * both author and narrator are from `content_creators`
@@ -103,18 +104,19 @@ includes both authors and narrators
 |`rating_overall`|integer| |
 |`rating_performance`|integer| |
 |`rating_story`|integer| |
+|`helpful_score`|integer|indexed, default: 0|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
  * indices on `book_id`, `user_id`, `rating_overall`, unique: true
- * index on `revew_type_id`
+ * indices on `review_type_id`, `helpful_score`
 
  ## `review_types`
-
-|column|datatype|details|notes|
-|---|---|---|---|
-|`id`|integer|not null, primary key| |
-|`type`|string|not null| 'editor', 'critic', or 'user'|
+3 valid types: 'editor', 'critic', or 'user'
+|column|datatype|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`type`|string|not null|
 
 ## `shopping_cart`
 |column|datatype|details|
