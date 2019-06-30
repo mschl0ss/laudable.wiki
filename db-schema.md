@@ -17,6 +17,8 @@
  [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart_books)
 
 
+.
+
 ## `users`
 standard users table
 
@@ -34,6 +36,8 @@ standard users table
 
  * indices on `username`, `email`, `session_token` unique: true
 
+.
+
 ## `content_creators`
 includes both authors and narrators
 
@@ -46,6 +50,8 @@ includes both authors and narrators
 
 #### Other demographic fields? (bday, etc)
 * index on `name`, unique: true
+
+.
 
 ## `books`
 * will need to convert price_in_cents to $0.00 format
@@ -68,6 +74,7 @@ includes both authors and narrators
 * indices on `title`, `author_id` & `narrator_id`, unique: true
 * both author and narrator are from `content_creators`
 
+.
 
 ## `categories`
 
@@ -80,6 +87,8 @@ includes both authors and narrators
 |`updated_at`|datetime|not null|
 
 * index on `category_name`, unique: true
+
+.
 
 ## `reviews`
 review types are limited to 3 types by model validation
@@ -103,6 +112,8 @@ review types are limited to 3 types by model validation
  * indices on `book_id`, `user_id`, `rating_overall`, unique: true
  * indices on `review_type_id`, `helpful_score`
 
+.
+
 ## `shopping_cart`
 |column|datatype|details|
 |---|---|---|
@@ -112,6 +123,8 @@ review types are limited to 3 types by model validation
 |`updated_at`|datetime|not null|
 
 * index on user_id
+
+.
 
 ## `books_in_user_library`
 joins table (users, books)
@@ -126,6 +139,8 @@ joins table (users, books)
 
 * indices on `user_id` & `book_id`
 
+.
+
 ## `books_in_user_wishlist`
 joins table (users, books)
 
@@ -139,6 +154,8 @@ joins table (users, books)
 
 * indices on `user_id` & `book_id`
 
+.
+
 ## `book_categories`
 joins table (books, category)
 
@@ -151,6 +168,8 @@ joins table (books, category)
 |`updated_at`|datetime|not null|
 
 * indices on `category_id` & `book_id`
+
+.
 
 ## `shopping_cart_books`
 joins tables (shopping_cart, books)
