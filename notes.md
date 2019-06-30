@@ -1,6 +1,6 @@
 
 ## Stuff I dont know (not an exhaustive list)
- - [ ] asdf
+ - [x] asdf
 ### - [ ] Can i have multiple routes going to the same place
 Given these two routes:
 1 `GET /api/books/:categoryId/books` - returns all books of a given category
