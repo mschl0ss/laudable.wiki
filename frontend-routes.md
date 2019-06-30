@@ -24,9 +24,11 @@
     * `Subcategories`
         * `SubcategoryItem`
     * `BooksSlideshow`
-        * `BookSlideshowItem`
+        * `BookSlideShowItem`
 * `/books/:bookId`
     * `BookShow`
+        * `BookSlideShowItem`
+        * `CommentItem`
 * `/users/:userId/books`
     * `UserLibraryIndex`
         * `UserLibraryIndexItem`
