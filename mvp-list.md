@@ -11,6 +11,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
 # Core MVPs
 
+.
+
 ## 1. Hosting on Heroku
 ### 7 / 03 / 2019 :: Wednesday :: 1 day
 
@@ -22,7 +24,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 * Users can't use certain features without logging in
     Adding reviews, personal library, shopping cart all require log in
 
-
+.
 
 ## 3. Audio Books / Categories
 ### 7 / 05 / 2019 :: Friday :: 1 day
@@ -36,7 +38,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 #### BONUS
 * On mouse over of an individual book, a pop up shows book info, overall review score, and the most helpful review
 
-
+.
      
 ## 4. Search
 ### 7 / 06 / 2019 :: Saturday :: 2 days
@@ -50,7 +52,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
   1. List of categories with count.  Each category is a clickable link to further narrow search results
   2. 'Filter by' section allows filtering by length & language
 
-
+.
      
 ## 5. Book Show Page with Comments
 ### 7 / 08 / 2019 :: Monday :: 2 days
@@ -66,7 +68,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 * Display a 'People who bought this also bought' section
 * Comments section is sortable by most recent or most helpful
 
-
+.
      
 ## 6 Library / Shopping Cart :: 7 / 10 / 2019 :: Wednesday :: 2 days
 ### 
@@ -83,9 +85,12 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 * SEARCH: results include either two buttons for adding to library/wishlist or a button 'In your library' that redirects to library
 * SHOW: If a book is in a user's library, they can leave a review on the show page
 
+.
      
 ## 7. Production README
 ### 7 / 12 / 2019 :: Friday :: 1/2 day
+
+.
 
 # Bonus MVPs
 
