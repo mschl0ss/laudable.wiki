@@ -4,7 +4,7 @@
 
 ##### Books:
  [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) . 
- [genre](https://github.com/mschl0ss/laudable/wiki/DB-Schema#genre)
+ [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories)
 
 #### Shopping Cart:
 [shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart)
@@ -12,7 +12,7 @@
 ##### Joins Tables:
  [books_in_user_library](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_user_library) .
  [books_in_user_wishlist](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books_in_user_wishlist) . 
- [book_genres](https://github.com/mschl0ss/laudable/wiki/DB-Schema#book_genres) .
+ [book_categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#book_categories) .
  [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart_books)
 
 
@@ -21,63 +21,77 @@ standard users table
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|username|string|not null, indexed, unique|
-|password_digest|string|not null|
-|session_token|string|not null, indexed, unique|
-|email|string|not null, indexed, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`username`|string|not null, indexed, unique|
+|`password_digest`|string|not null|
+|`session_token`|string|not null, indexed, unique|
+|`email`|string|not null, indexed, unique|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
- * indices on username, email, session_token unique: true
+ * indices on `username`, `email`, `session_token` unique: true
 
-## `content_creator`
+## `content_creators`
 includes both authors and narrators
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|name|string|not null, indexed, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`name`|string|not null, indexed, unique|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 #### Other demographic fields? (bday, etc)
-* index on name, unique: true
+* index on `name`, unique: true
 
 ## `books`
 
 |column|datatype|details|notes|
 |---|---|---|---|
-|id|integer|not null, primary key| |
-|Title|string|not null, indexed, unique| |
-|author_id|integer|not null, indexed| |
-|narrator_id|integer|not null, indexed| |
-|release_date|datetime|not null| |
-|price_in_cents|integer|not null|will need to convert to $0.00 format|
-|created_at|datetime|not null| |
-|updated_at|datetime|not null| |
+|`id`|integer|not null, primary key| |
+|`Title`|string|not null, indexed, unique| |
+|`author_id`|integer|not null, indexed| |
+|`narrator_id`|integer|not null, indexed| |
+|`release_date`|datetime|not null| |
+|`length_in_minutes`|integer|not null| |
+|`price_in_cents`|integer|not null|will need to convert to $0.00 format|
+|`created_at`|datetime|not null| |
+|`updated_at`|datetime|not null| |
 
-* indices on title, author_id & narrator_id, unique: true
+* indices on `title`, `author_id` & `narrator_id`, unique: true
 * both author and narrator are from `content_creators`
 
-## `genre`
+## `categories`
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|genre_name|string|not null, unique, indexed |
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`category_name`|string|not null, unique, indexed |
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
-* index on genre_name, unique: true
+* index on `category_name`, unique: true
 
-## `shopping_cart`
+## `reviews`
+
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed, unique|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`book_id`|integer|not null, indexed, unique|
+|`user_id`|integer|not null, indexed, unique|
+|`rating_overall`|integer| |
+|`rating_performance`|integer| |
+|`rating_story`|integer| |
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
+
+## shopping_cart
+|column|datatype|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed, unique|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
 * index on user_id
 
@@ -86,49 +100,49 @@ joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|book_id|integer|not null, indexed|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed|
+|`book_id`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
-* indices on user_id & book_id
+* indices on `user_id` & `book_id`
 
 ## `books_in_user_wishlist`
 joins table (users, books)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|user_id|integer|not null, indexed|
-|book_id|integer|not null, indexed|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`user_id`|integer|not null, indexed|
+|`book_id`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
-* indices on user_id & book_id
+* indices on `user_id` & `book_id`
 
-## `book_genres`
-joins table (books, genres)
+## `book_categories`
+joins table (books, category)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|book_id|integer|not null, indexed|
-|genre_id|integer|not null, indexed|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`book_id`|integer|not null, indexed|
+|`category_id`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
-* indices on genre_id & book_id
+* indices on category_id & book_id
 
 ## `shopping_cart_books`
 joins tables (shopping_cart, books)
 
 |column|datatype|details|
 |---|---|---|
-|id|integer|not null, primary key|
-|shopping_cart_id|integer|not null, indexed|
-|book_id|integer|not null, indexed|
-|created_at|datetime|not null|
-|updated_at|datetime|not null|
+|`id`|integer|not null, primary key|
+|`shopping_cart_id`|integer|not null, indexed|
+|`book_id`|integer|not null, indexed|
+|`created_at`|datetime|not null|
+|`updated_at`|datetime|not null|
 
-* index on shopping_cart_id, book_id
+* index on `shopping_cart_id`, `book_id`
