@@ -1,14 +1,13 @@
 
 ## Stuff I dont know (not an exhaustive list)
 
+.
 
-### Books and Languages
-I can't just do a model validation like I did with review type, because there are
-an unknown amount of potential languages
-Should I basically just ignore this?  Do a model validation where it has to include
 ### Categories, their parents and their children
 Anything wrong with loading all descendants into state when I grab a category?
 Should I just load all categories into state from the get go or actually grab as needed?
+
+.
 
 ### Can i have multiple routes going to the same place
 Given these two routes:
@@ -24,25 +23,37 @@ Does this work?  How would I differentiate between the two
 *current design in backend_routes*
 :`/books/:categoryId/books`
 
+.
+
 ### How do I implement search?
 Frontend routes?
 What ajax calls?
 
+.
+
 ### How much home page stuff to do?
 
+.
+
 ### When to implement footer?
+
+.
 
 ### ActiveStorage
 Since it's part of my bonus MVPs, how much do I need to engage with it?
 How do I get images for books?
 
-### Implement suggested books?  Best Sellers? New Releases?
+.
 
-tracking stats => frontend or backend?
+### Selecting books by criteria logic: Selectors in Frontend or Customize JSON views?
 maybe do in a selector?  maybe easier to do in backend because I'll have access to rails methods?
+
+.
 
 ### shopping cart implementation?
 Can we walk through the high level strategy?
+
+.
 
 ### Alternate name ideas: 
 Flawdable?  
