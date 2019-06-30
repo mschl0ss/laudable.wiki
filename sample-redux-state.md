@@ -1,4 +1,3 @@
-
 ```javascript
 {
     entities: {
@@ -6,12 +5,16 @@
             1: {
                 id: 1,
                 username: 'jsmith',
-                email: 'j@smith.com'
+                email: 'j@smith.com',
+                city: 'concord',
+                state: 'ca'
             },
             2: {
                 id: 2,
                 username: 'jdoe',
-                email: 'j@doe.com'
+                email: 'j@doe.com',
+                city: 'norfolk',
+                state: 'va'
             },
         },
         contentCreators: {
@@ -91,6 +94,8 @@
         reviews: {
             1: {
                 id: 1,
+                title: 'Actually the best book of the last 10 years',
+                body: 'So good.  Waiting so long for the last one.',
                 bookId: 1,
                 userId: 2,
                 reviewTypeId: 1,
@@ -100,6 +105,8 @@
             },
             2: {
                 id: 2,
+                title: 'Alan Moore\'s best',
+                body: 'This is the great author at his peak.  A master of his craft before the decadence set in.',
                 bookId: 2,
                 userId: 5,
                 reviewTypeId: 3,
