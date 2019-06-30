@@ -45,6 +45,7 @@
                 title: 'Name of the Wind',
                 authorId: 1,
                 narratorId: 2,
+                publisherSummary: 'Lorem ipsum dolor sit amet',
                 releaseDate: '1/1/2000',
                 lengthInMinutes: 500,
                 priceInCents: 2000,
@@ -56,6 +57,7 @@
                 title: 'Swamp Thing',
                 authorId: 3,
                 narratorId: 4,
+                publisherSummary: 'Lorem ipsum dolor sit amet',
                 releaseDate: '1/1/1980',
                 lengthInMinutes: 300,
                 priceInCents: 1500,
@@ -78,17 +80,20 @@
             1: {
                 id: 1,
                 parentCategoryId: null,
-                categoryName: 'Sci-Fi & Fantasy'
+                categoryName: 'Sci-Fi & Fantasy',
+                childCategoryIds: [ 5, 6, 7]
             },
             2: {
                 id: 2,
                 parentCategoryId: 3,
-                categoryName: 'Horror'
+                categoryName: 'Horror',
+                childCategoryIds: []
             },
             3: {
                 id: 3,
                 parentCategoryId: null,
                 categoryName: 'Fiction',
+                childCategoryIds: [3]
             }
         },
         reviews: {
@@ -102,6 +107,7 @@
                 ratingOverall: 5,
                 ratingPerformance: 3,
                 ratingStory: 5,
+                helpfulScore: 10,
             },
             2: {
                 id: 2,
@@ -110,9 +116,10 @@
                 bookId: 2,
                 userId: 5,
                 reviewTypeId: 3,
-                ratingOverall: 5
+                ratingOverall: 5,
                 ratingPerformance: 5,
-                ratingStory: 5
+                ratingStory: 5,
+                helpfulScore: -1,
             },
         },
         reviewTypes: {
