@@ -2,11 +2,11 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
  to browse the catalog, search for specific titles, leave reviews for books, and
  purchase books for their own library.
 
- Due date is 7/12
+Due date is 7/12
 
  ## Prework
  ### 6 / 30 / 2019 :: Sunday :: 1 day
-  * Prepare seed data
+  * Prepare seed data (COMPLETED)
 
 .
 
