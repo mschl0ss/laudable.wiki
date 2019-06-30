@@ -6,7 +6,8 @@
  [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) . 
  [languages](https://github.com/mschl0ss/laudable/wiki/DB-Schema#languages) . 
  [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories) .
- [reviews](https://github.com/mschl0ss/laudable/wiki/DB-Schema#reviews)
+ [reviews](https://github.com/mschl0ss/laudable/wiki/DB-Schema#reviews) .
+ [review_types](https://github.com/mschl0ss/laudable/wiki/DB-Schema#review_types)
 
 #### Shopping Cart:
 [shopping_cart](https://github.com/mschl0ss/laudable/wiki/DB-Schema#shopping_cart)
@@ -94,6 +95,7 @@ includes both authors and narrators
 |`id`|integer|not null, primary key|
 |`book_id`|integer|not null, indexed, unique|
 |`user_id`|integer|not null, indexed, unique|
+|`review_type_id`|integer|not null, indexed|
 |`rating_overall`|integer| |
 |`rating_performance`|integer| |
 |`rating_story`|integer| |
@@ -101,6 +103,14 @@ includes both authors and narrators
 |`updated_at`|datetime|not null|
 
  * indices on `book_id`, `user_id`, `rating_overall`, unique: true
+ * index on `revew_type_id`
+
+ ## `review_types`
+
+|column|datatype|details|notes|
+|---|---|---|---|
+|`id`|integer|not null, primary key| |
+|`type`|string|not null| 'editor', 'critic', or 'user'|
 
 ## shopping_cart
 |column|datatype|details|
