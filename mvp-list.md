@@ -2,7 +2,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
  to browse the catalog, search for specific titles, leave reviews for books, and
  purchase books for their own library.
 
-Due date is 7/12
+ Due date is 7/12
 
  ## Prework
  ### 6 / 30 / 2019 :: Sunday :: 1 day
@@ -23,6 +23,11 @@ Due date is 7/12
 
 ## 2. User sign up and sign in.  Demo user sign in.
 ### 7 / 03 / 2019 :: Wednesday :: 2 days
+* API JSON routes work. 'GET' requests show in browser, 'POST' works in postman
+    * USER SHOW - api/user/:userId (COMPLETED)
+    * USER CREATE - api/users (COMPLETED)
+    * SESSION CREATE - api/session
+    * SESSION DELETE - api/session
 * User is greeted by not logged in splash page
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try out the site
