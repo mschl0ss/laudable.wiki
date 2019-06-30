@@ -6,6 +6,10 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 
  Due date is 7/12
 
+ #### Prework
+ ### 6 / 30 / 2019 :: Sunday :: 1 day
+  * Prepare seed data
+
  ## 1. Hosting on Heroku
  ### 7 / 03 / 2019 :: Wednesday :: 1 day
 
