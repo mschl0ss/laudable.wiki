@@ -67,6 +67,7 @@ includes both authors and narrators
 |column|datatype|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
+|`parent_category_id`|integer| |
 |`category_name`|string|not null, unique, indexed |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
