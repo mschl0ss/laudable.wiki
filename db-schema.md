@@ -4,7 +4,7 @@
 
 ##### Books:
  [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) . 
- [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories)
+ [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories) .
  [reviews](https://github.com/mschl0ss/laudable/wiki/DB-Schema#reviews)
 
 #### Shopping Cart:
