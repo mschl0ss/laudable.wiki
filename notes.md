@@ -1,7 +1,7 @@
 
 ## Stuff I dont know (not an exhaustive list)
- - [x] asdf
-### - [ ] Can i have multiple routes going to the same place
+
+### Can i have multiple routes going to the same place
 Given these two routes:
 1 `GET /api/books/:categoryId/books` - returns all books of a given category
 2 `GET /api/books/:bookId` - returns a given book
@@ -11,8 +11,8 @@ could 1 just be `/books/:categoryId` ?  How would I diferentiate between the two
  look identical.  
 
 ### How do I implement search?
-  : Frontend routes?
-  : What ajax calls?
+Frontend routes?
+What ajax calls?
 
 ### How much home page stuff to do?
 
@@ -24,11 +24,11 @@ could 1 just be `/books/:categoryId` ?  How would I diferentiate between the two
 
 ### Implement suggested books?  Best Sellers? New Releases?
 
-: tracking stats => frontend or backend?
-: maybe do in a selector?  maybe easier to do in backend because I'll have access to rails methods?
+tracking stats => frontend or backend?
+maybe do in a selector?  maybe easier to do in backend because I'll have access to rails methods?
 
 ### shopping cart implementation?
-: Can we walk through the high level strategy?
+Can we walk through the high level strategy?
 
 ### Alternate name ideas: 
-: Flawdable?  
+Flawdable?  
