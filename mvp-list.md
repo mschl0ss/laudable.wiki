@@ -1,5 +1,3 @@
-# MVP List
-
 Laudable, an Audible clone, is an audiobook store and library that allows users
  to browse the catalog, search for specific titles, leave reviews for books, and
  purchase books for their own library.
