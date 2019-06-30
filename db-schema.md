@@ -29,6 +29,8 @@ standard users table
 |`password_digest`|string|not null|
 |`session_token`|string|not null, indexed, unique|
 |`email`|string|not null, indexed, unique|
+|`city`|string| |
+|`state`|string| |
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
@@ -93,6 +95,8 @@ includes both authors and narrators
 |column|datatype|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
+|`title`|string|not null|
+|`body`|text|not null|
 |`book_id`|integer|not null, indexed, unique|
 |`user_id`|integer|not null, indexed, unique|
 |`review_type_id`|integer|not null, indexed|
