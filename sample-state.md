@@ -103,7 +103,7 @@
                 body: 'So good.  Waiting so long for the last one.',
                 bookId: 1,
                 userId: 2,
-                reviewTypeId: 1,
+                reviewType: 'user',
                 ratingOverall: 5,
                 ratingPerformance: 3,
                 ratingStory: 5,
@@ -115,25 +115,11 @@
                 body: 'This is the great author at his peak.  A master of his craft before the decadence set in.',
                 bookId: 2,
                 userId: 5,
-                reviewTypeId: 3,
+                reviewTypeId: 'critic',
                 ratingOverall: 5,
                 ratingPerformance: 5,
                 ratingStory: 5,
                 helpfulScore: -1,
-            },
-        },
-        reviewTypes: {
-            1: {
-                id: 1,
-                type: 'user',
-            },
-            2: {
-                id: 2,
-                type: 'critic',
-            },
-            3: {
-                id: 3,
-                type: 'editor',
             },
         },
         shoppingCart: {
