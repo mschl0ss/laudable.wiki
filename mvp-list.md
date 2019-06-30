@@ -27,7 +27,8 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 * Users can sign up, sign in, and log out
 * Users can use a demo login to try out the site
 * Users can't use certain features without logging in
-    Adding reviews, personal library, shopping cart all require log in
+
+    *Adding reviews, personal library, shopping cart all require log in*
 
 .
 
