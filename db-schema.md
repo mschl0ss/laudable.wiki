@@ -112,7 +112,7 @@ includes both authors and narrators
 |`id`|integer|not null, primary key| |
 |`type`|string|not null| 'editor', 'critic', or 'user'|
 
-## shopping_cart
+## `shopping_cart`
 |column|datatype|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
