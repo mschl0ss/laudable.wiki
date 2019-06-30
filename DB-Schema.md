@@ -135,7 +135,7 @@ joins table (books, category)
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
-* indices on category_id & book_id
+* indices on `category_id` & `book_id`
 
 ## `shopping_cart_books`
 joins tables (shopping_cart, books)
