@@ -51,6 +51,7 @@ includes both authors and narrators
 
 ## `books`
 * will need to convert price_in_cents to $0.00 format
+
 |column|datatype|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
@@ -113,6 +114,7 @@ includes both authors and narrators
 
  ## `review_types`
 3 valid types: 'editor', 'critic', or 'user'
+
 |column|datatype|details|
 |---|---|---|
 |`id`|integer|not null, primary key|
