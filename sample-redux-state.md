@@ -44,6 +44,7 @@
                 releaseDate: '1/1/2000',
                 lengthInMinutes: 500,
                 priceInCents: 2000,
+                languageId: 1,
                 reviews: [3, 5, 7]
             },
             2: {
@@ -54,9 +55,20 @@
                 releaseDate: '1/1/1980',
                 lengthInMinutes: 300,
                 priceInCents: 1500,
+                languageId: 1,
                 reviews: [2, 4, 6]
             },
 
+        },
+        languages: {
+            1: {
+                id: 1,
+                language: 'english',
+            }
+            2: {
+                id: 2,
+                language: 'spanish',
+            },
         },
         categories: {
             1: {
