@@ -10,11 +10,11 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
  ### 6 / 30 / 2019 :: Sunday :: 1 day
   * Prepare seed data
 
- ## 1. Hosting on Heroku
- ### 7 / 03 / 2019 :: Wednesday :: 1 day
+ ### 1. Hosting on Heroku
+ #### 7 / 03 / 2019 :: Wednesday :: 1 day
 
- ## 2. User sign up and sign in.  Demo user sign in.
- ### 7 / 03 / 2019 :: Wednesday :: 2 days
+ ### 2. User sign up and sign in.  Demo user sign in.
+ #### 7 / 03 / 2019 :: Wednesday :: 2 days
   * Users can sign up, sign in, and log out
   * Users can use a demo login to try out the site
   * Users can't use certain features without logging in
