@@ -90,8 +90,7 @@ includes both authors and narrators
 .
 
 ## `reviews`
-review types are limited to 3 types by model validation
-* 'editor', 'critic', 'user'
+review types are limited to **'editor'**, **'critic'?**, or **'user'**
 
 |column|datatype|details|
 |---|---|---|
