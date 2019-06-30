@@ -1,7 +1,7 @@
-Welcome to the Laudable wiki!
-------------------------------
+# Welcome to the Laudable wiki!
 
-Laudable is an Audible clone created by Marc Schlossberg.  It replicates the core features and styling of the original site using Rails, React, and Redux.
+Laudable is an Audible clone created by Marc Schlossberg.  It replicates the core
+ features and styling of the original site using Node, Rails, React, and Redux.
 
 ### [Laudable Live]()
 
