@@ -1,5 +1,3 @@
-## Notes
-
 ```javascript
 {
     entities: {
@@ -63,11 +61,18 @@
         categories: {
             1: {
                 id: 1,
-                categoryName: 'Fantasy'
+                parentCategoryId: null,
+                categoryName: 'Sci-Fi & Fantasy'
             },
             2: {
                 id: 2,
+                parentCategoryId: 3,
                 categoryName: 'Horror'
+            },
+            3: {
+                id: 3,
+                parentCategoryId: null,
+                categoryName: 'Fiction',
             }
         },
         reviews: {
