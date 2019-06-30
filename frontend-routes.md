@@ -1,5 +1,3 @@
-# Frontend Routes
-
 ### Component Hierarchy
 
 * `Root`
