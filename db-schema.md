@@ -4,7 +4,6 @@
 
 #### Books:
  [books](https://github.com/mschl0ss/laudable/wiki/DB-Schema#books) .
- [languages](https://github.com/mschl0ss/laudable/wiki/DB-Schema#languages) . 
  [categories](https://github.com/mschl0ss/laudable/wiki/DB-Schema#categories) .
  [reviews](https://github.com/mschl0ss/laudable/wiki/DB-Schema#reviews)
 
@@ -50,6 +49,7 @@ includes both authors and narrators
 
 ## `books`
 * will need to convert price_in_cents to $0.00 format
+* model level validation on approved languages
 
 |column|datatype|details|
 |---|---|---|
@@ -61,22 +61,12 @@ includes both authors and narrators
 |`release_date`|datetime|not null|
 |`length_in_minutes`|integer|not null|
 |`price_in_cents`|integer|not null|
-|`language_id`|integer|not null|
+|`language`|string|not null|
 |`created_at`|datetime|not null|
 |`updated_at`|datetime|not null|
 
 * indices on `title`, `author_id` & `narrator_id`, unique: true
 * both author and narrator are from `content_creators`
-
-## `languages`
-|column|datatype|details|
-|---|---|---|
-|`id`|integer|not null, primary key|
-|`language`|string|not null, indexed, unique|
-|`created_at`|datetime|not null|
-|`updated_at`|datetime|not null|
-
- * index on `language`, unique: true
 
 
 ## `categories`
