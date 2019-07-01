@@ -1,8 +1,3 @@
-
-## Books & Languages
-
-* JSON view needs to package that up nicely
-
 ## Search
 
 * do a GET request for all books, filter on frontend (in selector?)
