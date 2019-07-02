@@ -11,6 +11,7 @@
 [shopping_cart](https://github.com/mschl0ss/laudable/wiki/schema#shopping_cart)
 
 #### Joins Tables:
+ [books_categories](https://github.com/mschl0ss/laudable/wiki/schema#bookcategories) .
  [books_in_user_collection](https://github.com/mschl0ss/laudable/wiki/schema#books_in_user_collection) .
  [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/schema#shopping_cart_books)
 
@@ -123,6 +124,19 @@ review types are limited to **'editor'**, **'critic'**, or **'user'**
 
 * index on user_id
 
+.
+
+## `books_categories`
+joins table (books, categories)
+should only contain leaf node categories.
+
+|column|datatype|details|
+|---|---|---|
+|`id`|integer|not null, primary key|
+|`book_id`|integer|not null, indexed|
+|`category_id`|integer|not null, indexed|
+
+indices on `book_id` & `category_id`
 .
 
 ## `books_in_user_collection`
