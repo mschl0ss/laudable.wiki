@@ -137,6 +137,7 @@ should only contain leaf node categories.
 |`category_id`|integer|not null, indexed|
 
 indices on `book_id` & `category_id`
+
 .
 
 ## `books_in_user_collection`
