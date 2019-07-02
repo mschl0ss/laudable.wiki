@@ -19,7 +19,6 @@
 .
 
 ## `users`
-standard users table
 
 |column|datatype|details|
 |---|---|---|
@@ -86,7 +85,7 @@ includes both authors and narrators
 .
 
 ## `reviews`
-review types are limited to **'editor'**, **'critic'**, or **'user'**
+* review types are limited to **'editor'**, **'critic'**, or **'user'**
 
 |column|datatype|details|
 |---|---|---|
@@ -122,8 +121,8 @@ review types are limited to **'editor'**, **'critic'**, or **'user'**
 .
 
 ## `book_categories`
-joins table (books, categories)
-should only contain leaf node categories.
+* joins table (books, categories)
+* should only contain leaf node categories.
 
 |column|datatype|details|
 |---|---|---|
@@ -139,7 +138,7 @@ should only contain leaf node categories.
 .
 
 ## `collection_books`
-joins table (users, books)
+* joins table (users, books)
 
 `collection_type` is either **'library'** or **'wishlist'**
 
@@ -158,7 +157,7 @@ joins table (users, books)
 .
 
 ## `shopping_cart_books`
-joins tables (shopping_cart, books)
+* joins tables (shopping_cart, books)
 
 |column|datatype|details|
 |---|---|---|
