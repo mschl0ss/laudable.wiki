@@ -11,7 +11,7 @@
 ### `users`
 
 * `GET    /api/users/:userId` - get user info
-    * returns user's library, wishlist, and shopping cart
+    * returns user's demographics, library, wishlist, and shopping cart
 
 * `POST   /api/users` - sign up
 
