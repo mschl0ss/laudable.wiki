@@ -140,7 +140,7 @@ indices on `book_id` & `category_id`
 
 .
 
-## `books_in_user_collection`
+## `book_in_user_collection`
 joins table (users, books)
 
 `collection_type` is either **'library'** or **'wishlist'**
