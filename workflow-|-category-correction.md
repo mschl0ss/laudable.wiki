@@ -19,3 +19,6 @@
 5. Run `rails db:reset`.
 6. Add model validations and associations for `book_categories`.
 7. Add associations for `books` & `categories`.
+8. Update wiki schema.
+9. Update wiki sample state.
+10. Consider if changes are needed for routes.
