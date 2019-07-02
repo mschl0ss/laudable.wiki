@@ -15,21 +15,14 @@
 
 * `POST   /api/users` - sign up
 
-* `POST   /api/users/:userId/library/:bookId` - adds a book to user's library 
-
-    *(add joins table row)*
-
-
+* `POST   /api/users/:userId/library/:bookId` - adds a book to user's library
 
 * `POST   /api/users/:userId/wishlist/:bookId` - adds a book to user's wishlist 
-    
-    *(add joins table row)*
 
 * `DELETE /api/users/:userId/wishlist/:bookId` - removes a book from user's wishlist 
-
-    *(delete joins table row)*
     
 * `POST   /api/users/:userId/shoppingCart/` - create a new shopping cart
+
 * `DELETE /api/users/:userId/shoppingCart/` - delete's user's shopping cart
 
 .
