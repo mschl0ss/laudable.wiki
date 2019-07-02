@@ -8,11 +8,11 @@
  [reviews](https://github.com/mschl0ss/laudable/wiki/schema#reviews)
 
 #### Shopping Cart:
-[shopping_cart](https://github.com/mschl0ss/laudable/wiki/schema#shopping_cart)
+[shopping_carts](https://github.com/mschl0ss/laudable/wiki/schema#shopping_carts)
 
 #### Joins Tables:
- [books_categories](https://github.com/mschl0ss/laudable/wiki/schema#book_categories) .
- [books_in_user_collection](https://github.com/mschl0ss/laudable/wiki/schema#books_in_user_collection) .
+ [book_categories](https://github.com/mschl0ss/laudable/wiki/schema#book_categories) .
+ [collection_books](https://github.com/mschl0ss/laudable/wiki/schema#collection_books) .
  [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/schema#shopping_cart_books)
 
 
@@ -113,7 +113,7 @@ review types are limited to **'editor'**, **'critic'**, or **'user'**
 
 .
 
-## `shopping_cart`
+## `shopping_carts`
 
 |column|datatype|details|
 |---|---|---|
@@ -126,7 +126,7 @@ review types are limited to **'editor'**, **'critic'**, or **'user'**
 
 .
 
-## `books_categories`
+## `book_categories`
 joins table (books, categories)
 should only contain leaf node categories.
 
@@ -140,7 +140,7 @@ indices on `book_id` & `category_id`
 
 .
 
-## `book_in_user_collection`
+## `collection_books`
 joins table (users, books)
 
 `collection_type` is either **'library'** or **'wishlist'**
