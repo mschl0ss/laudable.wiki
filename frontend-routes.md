@@ -20,7 +20,9 @@
     * `SessionForm`
 * `/category/:categoryId`
     * `CategoriesIndex`
+
         *index will never actually show all categories, just current category and it's children*
+        
         * `CategoryIndexItem`
     * `BooksSlideShow`
         * `BookSlideShowItem`
