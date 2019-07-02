@@ -11,7 +11,7 @@
 [shopping_cart](https://github.com/mschl0ss/laudable/wiki/schema#shopping_cart)
 
 #### Joins Tables:
- [books_categories](https://github.com/mschl0ss/laudable/wiki/schema#bookcategories) .
+ [books_categories](https://github.com/mschl0ss/laudable/wiki/schema#book_categories) .
  [books_in_user_collection](https://github.com/mschl0ss/laudable/wiki/schema#books_in_user_collection) .
  [shopping_cart_books](https://github.com/mschl0ss/laudable/wiki/schema#shopping_cart_books)
 
