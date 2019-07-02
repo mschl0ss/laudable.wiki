@@ -35,7 +35,7 @@
 .
 
 ## `content_creators`
-includes both authors and narrators
+* includes both authors and narrators
 
 |column|datatype|details|
 |---|---|---|
