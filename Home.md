@@ -3,7 +3,7 @@
 Laudable is an Audible clone created by Marc Schlossberg.  It replicates the core
  features and styling of the original site using Node, Rails, React, and Redux.
 
-### [Laudable Live]()
+### [Laudable Live](https://laudable.herokuapp.com/#/)
 
 ### Design Docs
 
