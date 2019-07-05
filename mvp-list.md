@@ -23,18 +23,16 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
 ## 2. User sign up and sign in.  Demo user sign in.
 ### 7 / 03 / 2019 :: Wednesday :: 2 days
 * API JSON routes work. 'GET' requests show in browser, 'POST' works in postman (PENDING COMPLETED)
-    * USER SHOW - api/user/:userId (PENDING COMPLETED)
-    * USER CREATE - api/users (PENDING COMPLETED)
-    * SESSION CREATE - api/session (PENDING COMPLETED)
-    * SESSION DELETE - api/session (PENDING COMPLETED)
 * User is greeted by auth route version of splash page
-* Users can sign up, log in, and log out (PENDING COMPLETED)
+* Users can sign up, log in, and log out
+* On log in, user is sent to protected splash page
 * Users can use a demo login to try out the site
 * Error messages display on failed sign up or log in
 * Users can't use certain features without logging in
 
     *Adding reviews, personal library, shopping cart all require log in*
 
+* All presentational components are styled like Audible.com
 .
 
 ## 3. Audio Books / Categories
