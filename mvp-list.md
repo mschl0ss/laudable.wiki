@@ -43,6 +43,7 @@ Laudable, an Audible clone, is an audiobook store and library that allows users
     * BooksSlideShow component - New Releases -Display those books in the given category that were released most recently
 
 #### BONUS
+* Category show page shows child categories and books from any of those children.
 * On mouse over of an individual book, a pop up shows book info, overall review score, and the most helpful review
 
 .
