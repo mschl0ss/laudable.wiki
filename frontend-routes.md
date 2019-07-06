@@ -12,6 +12,7 @@
 
 * `/`
     * `Main`
+
         *`Splash` *(on exact route)*
 * `/login`
     * `SessionForm`
