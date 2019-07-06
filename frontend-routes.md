@@ -11,10 +11,8 @@
 ### Main Component
 
 * `/`
-    * `NoSessionSplash`
-
-    OR
-    * `SessionSplash`
+    * `Main`
+        *`Splash` *(on exact route)*
 * `/login`
     * `SessionForm`
 * `/signup`
