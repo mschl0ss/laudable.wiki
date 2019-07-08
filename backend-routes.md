@@ -41,6 +41,12 @@
 
 .
 
+### `contentCreators`
+
+* `GET /api/contentCreators/` - returns all narrators and authors, with created books nested
+
+.
+
 ### `categories`
 
 * `GET /api/categories/` - returns all all categories, with array of children ids
